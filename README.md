@@ -1,4 +1,4 @@
-# fury
+# multibody
 
 ## Summary
 
